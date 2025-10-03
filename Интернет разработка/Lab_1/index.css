@@ -1,0 +1,66 @@
+BLOCKQUOTE {
+	font-style: italic;
+}
+
+
+.main_name {
+	text-align: center;
+}
+
+.name_group {
+	background-color: red;
+	display: inline-block;
+	border-radius: 7px;
+
+}
+
+.Group {
+	margin-right: 10px;
+	text-align: right;
+}
+
+.poem {
+	border-style: dashed;
+	border-radius: 7px;
+	display: inline-block ;
+
+}
+
+
+h5 {
+	font-weight: normal;
+	margin-right: 10px;
+	text-align: right
+}
+
+
+
+.hist {
+	background-color: #C5C4C5;
+	height: 500px;
+}
+
+.name {
+	text-align: center;
+	margin-bottom: 1em;
+	font-family: Arial;
+	font-size: 40px;
+	color: blue;
+	font-weight: bold;
+	text-shadow: 4px 4px rgba(0,0,0,0.2);;
+}
+
+
+.text {
+	text-indent: 30px;
+	line-height: 1.5 em;
+	background-color: white;
+	margin-left: 15em;
+	margin-right: 15em;
+	padding-left: 1em;
+	padding-right: 1em;
+	border-right-style: double;
+	border-right-width: 4px;
+	border-right-color: blue;
+	font-size: 23px;
+}

@@ -1,0 +1,34 @@
+.lab {
+	text-align: center;
+}
+
+caption {
+	font-style: italic;
+}
+
+table {
+	text-align: center;
+	font-family: Courier New;
+    width: 50%;
+    margin: 0 auto;
+	border-collapse: collapse;
+}
+
+
+th{
+
+	
+}
+
+td {
+	
+}
+
+.border
+{
+	border: 1px solid black;
+}
+
+.link {
+
+}

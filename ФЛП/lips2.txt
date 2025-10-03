@@ -1,0 +1,35 @@
+(defun f(l n)
+(if (> n 0) (f (cdr l) (- n 1)) (print l))
+)
+(f '(5 4 8 0 7 2 5 8 9) 4)
+
+
+(defun f(l n)
+(if (= n 0)
+l (f (append (cdr l) (cons (car l) nil) ) (- n 1))
+)
+)
+(print (f '(a s d f g) 3))
+
+
+(defun get_count (l x count)
+(if (null l)
+count
+(if (string= (car l) x)
+(get_count (cdr l) x (+ count 1))
+(get_count (cdr l) x count))))
+
+(defun f (l &optional result)
+(if (null l)
+(reverse result)
+(f (remove-letter (cdr l) (car l))
+(cons (list (car l) (get_count l (car l) 0)) result))))
+
+(defun remove-letter (l x)
+(if (null l)
+'()
+(if (string= (car l) x)
+(remove-letter (cdr l) x)
+(cons (car l) (remove-letter (cdr l) x)))))
+
+(print (f '(b c a b b c b c a)))

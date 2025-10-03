@@ -1,0 +1,87 @@
+% cyclic_shift.pl
+
+% Предикат для циклического сдвига списка на N элементов вправо
+cyclic_shift(List, N, Result) :-
+    length(List, Len),    % Получаем длину списка
+    N_mod is N mod Len,   % Вычисляем остаток от деления N на длину списка
+    N_shift is Len - N_mod, % Исправлено вычисление количества элементов, на которое нужно сдвинуть
+
+    % Вызываем вспомогательный предикат для выполнения сдвига
+    cyclic_shift_helper(List, N_shift, Result).
+
+% Вспомогательный предикат для выполнения сдвига
+cyclic_shift_helper(List, 0, List).
+cyclic_shift_helper(List, N, Result) :-
+    % Вызываем вспомогательный предикат для выполнения сдвига
+    cyclic_shift_helper(List, N, N, Result).
+
+% Вспомогательный предикат для выполнения сдвига
+cyclic_shift_helper(ResultShifted, 0, _, ResultShifted).
+cyclic_shift_helper([H|T], N, Count, Result) :-
+    % Уменьшаем счетчик
+    N_new is N - 1,
+    % Переносим голову в хвост
+    append(T, [H], NewList),
+    % Рекурсивно вызываем предикат
+    cyclic_shift_helper(NewList, N_new, Count, Result).
+
+
+cyclic_shift([1, 2, 3, 4, 5], 3, Result).
+
+
+
+
+____________________________________________________________________________________
+
+
+working_directory(_, 'путь к файлу').
+[sort_words].
+
+
+
+% Предикат для чтения строки с клавиатуры
+read_line(Stream, Line) :-
+    read_line_to_codes(Stream, Codes),
+    string_codes(Line, Codes).
+
+% Предикат для разбиения строки на слова
+split_line(Line, Words) :-
+    atomic_list_concat(Words, ' ', Line).
+
+% Предикат для сортировки списка слов
+sort_words(Words, SortedWords) :-
+    predsort(compare_words, Words, SortedWords).
+
+% Предикат для сравнения двух слов
+compare_words(Order, Word1, Word2) :-
+    compare(Order, Word1, Word2).
+
+% Предикат для обработки строки: чтение, разбиение, сортировка и запись в файл
+process_line(InStream, OutStream) :-
+    read_line(InStream, Line),
+    split_line(Line, Words),
+    sort_words(Words, SortedWords),
+    atomic_list_concat(SortedWords, ' ', SortedLine),
+    writeln(OutStream, SortedLine).
+
+% Предикат для обработки всех строк в файле
+process_file(InStream, OutStream) :-
+    repeat,
+    process_line(InStream, OutStream),
+    at_end_of_stream(InStream), !.
+
+% Основной предикат программы
+main :-
+    write('Input file: '),
+    read_line(user_input, InFileName),
+    write('Output file: '),
+    read_line(user_input, OutFileName),
+    open(InFileName, read, InStream),
+    open(OutFileName, write, OutStream),
+    process_file(InStream, OutStream),
+    close(InStream),
+    close(OutStream),
+    write('Done.').
+
+% Запустить программу
+:- main.

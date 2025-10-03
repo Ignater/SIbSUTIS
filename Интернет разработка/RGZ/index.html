@@ -1,0 +1,160 @@
+<html>
+	<head>
+		<meta charset = "UTF-8" name = "viewport" content = "width=device-width, initial-scale=1">
+		<link rel = "stylesheet" href = "style.css">
+		<title>РГЗ</title>
+	</head>
+	<body>
+		<div id = "body">
+			<div class = "header">
+				<h1>" Божественная "  Тойота</h1>
+				<img src = "img/Toyota.png" class = "logo">
+					<div class = "menu">
+			<button class = "but1"><a href = "list2.html">1</a></button>
+			<button class = "but2"><a href = "index.html">2</a></button>
+			<button class = "but3"><a href = "list3.html">3</a></button>
+			<button class = "but4"><a href = "https://www.toyota.ru">4</a></button>
+			<button class = "but5"><a href = "list5.html">5</a></button>
+		</div>
+				<p id = "q">0</p>
+				<p class = "sum">0 р.</p>
+				<img onclick = "openlist()" class = "kor" src = "img/korzina.png">
+			
+			</div>
+			<div class = "main">
+				<div class = "change">
+					<button onclick = "show(this)">Седаны</button>
+					<button onclick = "show(this)">Хэтчбеки</button>
+					<button onclick = "show(this)">Кроссоверы</button>
+				</div>
+				<div class = "list1">
+					<div class = "card">
+						<img src = "img/Toyota1.png">
+						<p>Toyota Camry</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>2 600 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota2.png">
+						<p>Toyota Corolla</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>1 700 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota3.png">
+						<p>Toyota Avensis</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>2 200 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota4.png">
+						<p>Toyota Mark X</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>2 450 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota5.png">
+						<p>Toyota Avalon</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>1 800 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota6.png">
+						<p>Toyota Mirai</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>1 150 000 руб.</p>
+					</div>
+				</div>
+				<div class = "list2">
+					<div class = "card">
+						<img src = "img/Toyota7.png">
+						<p>Toyota Yaris</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>900 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota8.png">
+						<p>Toyota Prius</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>2 000 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota9.png">
+						<p>Toyota Etios</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>1 800 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota10.png">
+						<p>Toyota Auris</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>1 300 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota11.png">
+						<p>Toyota Aygo</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>900 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota12.png">
+						<p>Toyota iQ</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>800 000 руб.</p>
+					</div>
+				</div>
+				<div class = "list3">
+					<div class = "card">
+						<img src = "img/Toyota13.png">
+						<p>Toyota Highlander</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>4 700 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota14.png">
+						<p>Toyota Venza</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>2 750 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota15.png">
+						<p>Toyota RAV4</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>3 900 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota16.png">
+						<p>Toyota C-HR</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>2 400 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota17.png">
+						<p>Toyota bZ4X</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>3 600 000 руб.</p>
+					</div>
+					<div class = "card">
+						<img src = "img/Toyota18.png">
+						<p>Toyota Corolla Cross</p>
+						<button onclick = "Sum(this)">Купить</button>
+						<p>1 800 000 руб.</p>
+					</div>
+				</div>
+			</div>
+			<div class = "bottom"></div>
+		</div>
+		<div class = "spisok">
+			<table cellspacing = "10">
+				<tr>
+					<th>№</th>
+					<th>Название</th>
+					<th>Цена</th>
+					<th></th>
+				</tr>
+			</table>
+			<button onclick = "Close()">Закрыть</button>
+		</div>
+	</body>
+</html>
+<script src = "script.js"></script>

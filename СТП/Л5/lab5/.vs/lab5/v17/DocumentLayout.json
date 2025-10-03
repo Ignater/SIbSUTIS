@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3F75486-E3AF-44DA-BEFF-54CFDD2427FE}|UnitTestNumber\\UnitTestNumber.csproj|c:\\users\\ignat\\desktop\\sibsutis\\\u0441\u0442\u043F\\\u043B5\\lab5\\unittestnumber\\unittestpnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3F75486-E3AF-44DA-BEFF-54CFDD2427FE}|UnitTestNumber\\UnitTestNumber.csproj|solutionrelative:unittestnumber\\unittestpnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E23A70A-1904-4408-98A5-B484338CEC87}|lab7\\lab5.csproj|c:\\users\\ignat\\desktop\\sibsutis\\\u0441\u0442\u043F\\\u043B5\\lab5\\lab7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E23A70A-1904-4408-98A5-B484338CEC87}|lab7\\lab5.csproj|solutionrelative:lab7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E23A70A-1904-4408-98A5-B484338CEC87}|lab7\\lab5.csproj|c:\\users\\ignat\\desktop\\sibsutis\\\u0441\u0442\u043F\\\u043B5\\lab5\\lab7\\pnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E23A70A-1904-4408-98A5-B484338CEC87}|lab7\\lab5.csproj|solutionrelative:lab7\\pnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E23A70A-1904-4408-98A5-B484338CEC87}|lab7\\lab5.csproj|c:\\users\\ignat\\desktop\\sibsutis\\\u0441\u0442\u043F\\\u043B5\\lab5\\lab7\\tpnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E23A70A-1904-4408-98A5-B484338CEC87}|lab7\\lab5.csproj|solutionrelative:lab7\\tpnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTestPNumber.cs",
+              "DocumentMoniker": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\UnitTestNumber\\UnitTestPNumber.cs",
+              "RelativeDocumentMoniker": "UnitTestNumber\\UnitTestPNumber.cs",
+              "ToolTip": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\UnitTestNumber\\UnitTestPNumber.cs",
+              "RelativeToolTip": "UnitTestNumber\\UnitTestPNumber.cs",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAYwB8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T12:33:31.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\lab7\\Program.cs",
+              "RelativeDocumentMoniker": "lab7\\Program.cs",
+              "ToolTip": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\lab7\\Program.cs",
+              "RelativeToolTip": "lab7\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T12:33:01.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TPNumber.cs",
+              "DocumentMoniker": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\lab7\\TPNumber.cs",
+              "RelativeDocumentMoniker": "lab7\\TPNumber.cs",
+              "ToolTip": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\lab7\\TPNumber.cs",
+              "RelativeToolTip": "lab7\\TPNumber.cs",
+              "ViewState": "AgIAAFICAAAAAAAAAAAYwHACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T12:29:46.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PNumber.cs",
+              "DocumentMoniker": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\lab7\\PNumber.cs",
+              "RelativeDocumentMoniker": "lab7\\PNumber.cs",
+              "ToolTip": "C:\\Users\\ignat\\Desktop\\SIbSUTIS\\\u0421\u0422\u041F\\\u041B5\\lab5\\lab7\\PNumber.cs",
+              "RelativeToolTip": "lab7\\PNumber.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T12:29:39.842Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

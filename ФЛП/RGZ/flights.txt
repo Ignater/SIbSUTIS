@@ -1,0 +1,11 @@
+flight(flight1, "Paris", 200).
+flight(flight2, "Rome", 150).
+flight(flight3, "London", 180).
+flight(flight4, "New York", 300).
+flight(flight5, "Moscow", 250).
+flight(flight6, "Paris", 200).
+flight(flight7, "Paris", 250).
+flight(flight8, "Moscow", 230).
+flight(flight9, "Moscow", 1234).
+flight(flight10, "Moscow", 5898).
+flight(flight11, "Moscow", 266).

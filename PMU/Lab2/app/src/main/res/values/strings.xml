@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Lab2</string>
+    <string name="title_home">About</string>
+    <string name="title_dashboard">ListView</string>
+    <string name="title_notifications">TableLayout</string>
+    <string name="sign">sign</string>
+    <string name="todo">TODO</string>
+    <string-array name="goods">
+        <item>Продукты</item>
+        <item>Химия</item>
+        <item>Канц. товары</item>
+        <item>Хоз. товары</item>
+        <item>Техника</item>
+        <item>Электроника</item>
+        <item>Прочее</item>
+    </string-array>
+</resources>

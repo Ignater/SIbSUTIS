@@ -1,0 +1,27 @@
+body {
+	background-color: #C5C4C5;
+}
+
+.name {
+	text-align: center;
+	margin-bottom: 1em;
+	font-family: Arial;
+	font-size: 20px;
+	color: blue;
+	font-weight: bold;
+	text-shadow: 1.5px 1.5px rgba(0,0,0,0.2);;
+}
+
+
+.text {
+	text-indent: 30px;
+	line-height: 1.5 em;
+	background-color: white;
+	margin-left: 5em;
+	margin-right: 2em;
+	padding-left: 1em;
+	padding-right: 1em;
+	border-right-style: double;
+	border-right-width: 4px;
+	border-right-color: blue;
+}

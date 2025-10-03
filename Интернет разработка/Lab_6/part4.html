@@ -1,0 +1,22 @@
+<html>
+	<head>
+			<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</head>
+	<script>
+		function square(form4) {
+			form4.inp2.value = form4.inp1.value * form4.inp1.value
+		}
+	</script>
+	<body bgcolor="#99CB27">
+		<p><font size=5><b>Вычислить площадь</b></font></p>
+		<p><b>Выделите поле 'Сторона</b></p><br>
+		<form name="form4">
+			<label for="inp1">Сторона: </label>
+			<input name="inp1" type="textbox" onSelect="square(form4)">
+			<br>
+			<label for="inp2">Площадь: </label>
+			<input name="inp2" type="textbox">
+		</form>
+	</body>
+</html>

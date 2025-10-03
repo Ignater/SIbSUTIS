@@ -1,0 +1,5 @@
+{
+    "alphabet": ["a", "b", "c"],
+    "start_substring": "aab",
+    "end_substring": "bbc"
+}

@@ -1,0 +1,55 @@
+(defun member-of-set(element set)
+(cond
+((null set) nil)
+((equal element (car set)) t)
+(t (member-of-set element (cdr set)))))
+
+(defun f(set1 set2)
+(cond
+((and (null set1) (null set2)) t)
+((or (null set1) (null set2)) nil)
+((member-of-set (car set1) set2)
+(f(cdr set1) (remove (car set1) set2 :test #'equal)))
+(t nil)))
+
+(print (f '(1 2 3 4) '(3 2 1 4)))
+(print (f '(1 2 3) '(4 5 6)))
+
+
+
+
+(defun transpose-matrix (matrix)
+(if (null (car matrix))
+nil
+(cons (mapcar #'car matrix)
+(transpose-matrix (mapcar #'cdr matrix)))))
+
+(transpose-matrix '((1 2 3 4) (5 6 7 8) (9 10 11 12)))
+
+
+
+
+(defun apply-operation (list1 list2 operation)
+(if (and (not (null list1)) (not (null list2)))
+(cons (funcall operation (car list1) (car list2)) (apply-operation (cdr list1) (cdr list2) operation))
+nil))
+
+;; Пример использования:
+
+;; Определение функции для выбора максимального элемента
+(defun max-of-two (a b)
+(if (> a b) a b))
+
+;; Применение операции выбора максимального элемента к спискам
+(setq list1 '(1 5 3))
+(setq list2 '(2 4 6))
+
+(setq result (apply-operation list1 list2 #'max-of-two))
+(print result) ; Выведет (2 5 6)
+
+;; Применение операции деления к спискам
+(setq list1 '(8 9 7))
+(setq list2 '(2 3 1))
+
+(setq result (apply-operation list1 list2 #'/))
+(print result) ; Выведет (5 5 5)

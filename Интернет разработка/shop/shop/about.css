@@ -1,0 +1,152 @@
+body {
+	margin: 0px;
+	overflow-x: auto;
+	background: url(img/about.jpg);
+
+}
+
+
+
+.header {
+	width: 100%;
+	height: 171px;
+	background: url(img/shop_back.jpg) no-repeat center top/cover;
+
+}
+
+
+
+.header h1 {
+
+	text-align: center;
+	font-size: 64px;
+	margin: 0px;
+	text-transform: uppercase;
+	font-family: AR DESTINE;
+	color:#FFFFE1!important;
+	text-shadow: 2px 2px 2px #366DDA;
+
+	
+}
+
+.logo {
+	width: 70px;
+	height: 50px;
+	position: absolute;
+	left: 3%;
+	top: 50px;
+}
+.header button{
+
+	width: 191px;
+	height: 51px;
+	background: #366DDA;
+	border-radius: 10px;
+	border: 0px solid black;
+	position: relative;
+	left: 10%;
+	margin-left: 120px;
+	margin-top: 20px;
+	font-size: 20px;
+	color: #D998FA;
+}
+
+.header img{
+	height: 50px;
+} 
+
+.butons{
+	padding-left: 65px;
+	
+}
+
+@keyframes shadow{
+	from{top: 0px;}
+	to{top: 10px;}
+}
+
+
+
+/*
+@keyframes shadow{
+	0%{
+		box-shadow: 0px 0px 0xp 0px red;
+		transform: translate(10px, 50%);
+	}
+
+	50%{
+		box-shadow: 0px 0px 0xp 10px red;
+		transform: translate(10px, 50%);
+	}
+
+	100%{
+		box-shadow: 0px 0px 0xp 0px red;
+		transform: translate(10px, 50%);
+	}
+}
+
+@keyframes shadow{
+	0%{box-shadow: 0px 0px 0xp 0px red;}
+	50%{box-shadow: 0px 0px 0xp 10px red;}
+	100%{box-shadow: 0px 0px 0xp 0px red;}
+}
+*/
+.header button:hover{
+	animation: shadow 1s infinite;
+	box-shadow: 0px 0px 10px 10px #8EDEF0;
+}
+
+
+.main {
+
+}
+
+.main h2 {
+	padding-top: 20px;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.main p {
+	margin-left: 250px;
+	margin-right: 250px;
+	padding-top: 100px;
+}
+
+.container{
+	display: flex;
+}
+.card{
+	
+	margin-top: 60px;
+	padding-top: 20px;
+	margin-left: 150px;
+	border-radius: 10px;
+}
+
+.card img{
+	margin-left: 3.5em;
+	margin-top: 10px;
+	height: 100px;
+	width: 100px;
+}
+
+
+.bot{
+	width: 100%;
+	height: 200px;
+	background: url(img/back_shop_2.jpg) no-repeat center;
+	margin-top: 290px;
+}
+
+.bot a {
+	position: relative;
+	top: 20%;
+	left: 95%;
+}
+
+.bot a img{
+	width: 20px;
+	height: 20px;
+}
+

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "stp_2", "stp_2\stp_2.csproj", "{15D964C5-B92A-481D-AC8D-9C1F614D7ED3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTestProject1", "UnitTestProject1\UnitTestProject1.csproj", "{34903A22-E266-4A1D-86F2-0F9C0BDA1657}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DebugProject", "DebugProject\DebugProject.csproj", "{67812C95-89FA-4E70-9933-A972A00F1910}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15D964C5-B92A-481D-AC8D-9C1F614D7ED3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15D964C5-B92A-481D-AC8D-9C1F614D7ED3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15D964C5-B92A-481D-AC8D-9C1F614D7ED3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15D964C5-B92A-481D-AC8D-9C1F614D7ED3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34903A22-E266-4A1D-86F2-0F9C0BDA1657}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34903A22-E266-4A1D-86F2-0F9C0BDA1657}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34903A22-E266-4A1D-86F2-0F9C0BDA1657}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34903A22-E266-4A1D-86F2-0F9C0BDA1657}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67812C95-89FA-4E70-9933-A972A00F1910}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67812C95-89FA-4E70-9933-A972A00F1910}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67812C95-89FA-4E70-9933-A972A00F1910}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67812C95-89FA-4E70-9933-A972A00F1910}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B965851B-220B-4544-B7DD-0A22509198A2}
+	EndGlobalSection
+EndGlobal

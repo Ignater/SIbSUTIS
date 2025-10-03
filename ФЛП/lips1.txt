@@ -1,0 +1,6 @@
+(print (car (cdr (cdr (car (cdr '(1 (2 (3 4) *) 5)))))))
+(cons '(a (b c)) nil)
+(print (cons (cons 1 nil) (cons (cons 2 (cons 3 nil)) nil)))
+(print (list (list 1) (list 2 3)))
+(defun f2(l) (append (list (car l) (cadr l) (car (last l))) (butlast (cdddr l)) (list (caddr l))))
+(print (f2 (quote (1 2 3 4 5 6 7 8 9))))
